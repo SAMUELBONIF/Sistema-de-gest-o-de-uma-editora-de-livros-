@@ -1,0 +1,160 @@
+.relatorio {
+    background: #673ab7;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+
+ 
+
+.relatorio:hover {
+    background: #512da8;
+}
+
+.fatura {
+    background: #ff9800;
+    color: white;
+}
+
+.fatura:hover {
+    background: #e68900;
+}
+
+
+
+
+
+/* Estilo do formulário */
+.form-container {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botões */
+button {
+    background: #1d92dc;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #146ba1;
+}
+
+.fatura {
+    background: #ff9800;
+    color: white;
+}
+
+.relatorio {
+    background: #673ab7;
+    color: white;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #1d92dc;
+    color: white;
+}
+.btnrelatorio{
+  float:right;
+  margin: 10px;
+}
+
+
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
+/* Ajuste do layout geral */
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Envolve todo o conteúdo */
+  .wrapper {
+    display: flex;
+    flex: 1;
+  }
+  
+  /* MENU LATERAL */
+  .menu-lateral {
+    width: 250px; /* Define a largura do menu */
+    background-color:#1d92dc ;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    overflow-y: auto; /* Adiciona scroll caso necessário */
+  }
+  
+  /* Links do menu */
+  .menu-item {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+  }
+  
+  .menu-item:hover {
+    background-color: #e7ebee;
+  }
+  
+  /* CONTEÚDO PRINCIPAL */
+  .container {
+    flex: 1;
+    margin-left: 250px; /* Empurra o conteúdo para não ficar atrás do menu */
+    padding: 20px;
+  }
+  
+  /* Rodapé */
+  .rodape {
+    background-color: #1d92dc;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    position: relative;
+  }
+  
+

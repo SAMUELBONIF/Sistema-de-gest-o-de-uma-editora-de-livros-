@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financeiro | Software de Gestão</title>
+    <link rel="stylesheet" href="vendas.css">
+</head>
+<body>
+   
+    <div class="wrapper">
+    
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+            <h2>📚 Editora</h2>
+            <nav>
+                <a href="gestão.html" class="menu-item active">🏠 Dashboard</a>
+                <a href="estoque.html" class="menu-item">📖 Livros</a>
+                <a href="autores.html" class="menu-item">👤 Autores</a>
+                <a href="pedidos.html" class="menu-item">📦 Pedidos</a>
+                <a href="vendas.html" class="menu-item">📊 Relatórios</a>
+                <a href="configura.html" class="menu-item">⚙️ Configurações</a>
+            </nav>
+        </aside>
+
+
+        <div class="container">
+        <h1>📊 Financeiro</h1>
+    <section class="resumo-financeiro">
+        <div class="card receita">
+            <h2>Receitas</h2>
+            <p id="total-receitas">150.000,00KZ</p>
+        </div>
+        <div class="card despesas">
+            <h2>Despesas</h2>
+            <p id="total-despesas"> 45.000,00KZ</p>
+        </div>
+        <div class="card lucro">
+            <h2>Lucro Líquido</h2>
+            <p id="lucro-liquido"> 105.000,00KZ</p>
+        </div>
+    </section>
+
+    <section class="transacoes">
+        <h2>📌 Últimas Transações</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Descrição</th>
+                    <th>Tipo</th>
+                    <th>Valor</th>
+                </tr>
+            </thead>
+            <tbody id="tabela-transacoes">
+                <!-- Transações dinâmicas adicionadas aqui -->
+            </tbody>
+        </table>
+    </section>
+
+    <section class="botoes">
+        <button class="btn adicionar" onclick="adicionarReceita()">Adicionar Receita</button>
+        <button class="btn remover" onclick="adicionarDespesa()">Adicionar Despesa</button>
+        <button class="btn fatura" onclick="emitirFatura()">Emitir Fatura</button>
+        <button class="btn relatorio" onclick="gerarRelatorio()">Gerar Relatório</button>
+    </section>
+
+<!-- Modal para Emitir Fatura -->
+<div id="modalFatura" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="fecharModal('modalFatura')">&times;</span>
+        <h2>Emitir Fatura</h2>
+        <label>Nome do Cliente:</label>
+        <input type="text" id="clienteNome">
+        <label>Item:</label>
+        <input type="text" id="itemNome">
+        <label>Quantidade:</label>
+        <input type="number" id="itemQuantidade">
+        <label>Valor Total (KZ):</label>
+        <input type="number" id="faturaValor">
+        <button onclick="gerarFaturaPDF()">Gerar Fatura</button>
+    </div>
+</div>
+
+<!-- Modal para Gerar Relatório -->
+<div id="modalRelatorio" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="fecharModal('modalRelatorio')">&times;</span>
+        <h2>Gerar Relatório Financeiro</h2>
+        <button onclick="gerarRelatorioPDF()">Gerar Relatório</button>
+    </div>
+</div>
+
+
+        </div>
+    </div>
+
+
+
+
+<footer class="rodape">
+    <p>📚 Sistema de Gestão de Editora - Todos os direitos reservados &copy; 2025</p>
+  </footer>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.3.1/jspdf.umd.min.js"></script>
+    <script src="vendas.js"></script>
+</body>
+</html>

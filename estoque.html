@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Estoque</title>
+    <link rel="stylesheet" href="estoque.css">
+</head>
+<body>
+
+    <div class="wrapper">
+    
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+            <h2>📚 Editora</h2>
+            <nav>
+                <a href="gestão.html" class="menu-item active">🏠 Dashboard</a>
+                <a href="estoque.html" class="menu-item">📖 Livros</a>
+                <a href="autores.html" class="menu-item">👤 Autores</a>
+                <a href="pedidos.html" class="menu-item">📦 Pedidos</a>
+                <a href="vendas.html" class="menu-item">📊 Relatórios</a>
+                <a href="configura.html" class="menu-item">⚙️ Configurações</a>
+            </nav>
+        </aside>
+
+
+    <div class="container">
+        <h1>📚 Gestão de Estoque</h1>
+
+        <!-- Formulário para adicionar ou editar livros -->
+       
+        <div class="form-container">
+            <h2 id="formTitle">Adicionar Livro</h2>
+             <input type="hidden" id="editIndex">  <!-- Campo oculto para edição -->
+            <input type="text" id="titulo" placeholder="Título do Livro">
+            <input type="text" id="autor" placeholder="Autor">
+            <input type="number" id="quantidade" placeholder="Quantidade">
+            <input type="text" id="genero"     placeholder="Genero">
+            <input type="number" id="preco"      placeholder="Preço">
+            <input type="date"   id="data"       placeholder="Data de publicação">
+            <button id="salvarBtn" onclick="salvarLivro()">Adicionar ao Estoque</button>
+        </div>
+
+
+
+
+
+
+
+        <input type="text" id="pesquisa" placeholder="🔍 Pesquisar por título ou autor" onkeyup="pesquisarLivro()">
+
+
+<!-- Botão para gerar relatório -->
+<button id="btnRelatorio">Gerar Relatório</button>
+
+
+
+
+<!-- Tabela de Estoque -->
+        <h2>📦 Livros em Estoque</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Quantidade</th>
+                    <th>Preço</th>
+                    <th>Gênero</th>
+                    <th>Data de publicação</th>
+                    <th>ID-Livro</th>
+                    <th>Ações</th>
+                    <th></th>
+                </tr>
+            </thead>
+              <tbody id="tabelaEstoque"> 
+                <!-- Os livros adicionados aparecerão aqui -->
+                </tbody>
+           
+        </table>
+    </div>
+    </div>
+
+    <footer class="rodape">
+        <p>📚 Sistema de Gestão de Editora - Todos os direitos reservados &copy; 2025</p>
+      </footer>
+      
+    <script src="estoque.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+
+
+</body>
+</html>

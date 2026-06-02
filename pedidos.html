@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Pedidos</title>
+    <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+
+    <div class="wrapper">
+    
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+            <h2>📚 Editora</h2>
+            <nav>
+                <a href="gestão.html" class="menu-item active">🏠 Dashboard</a>
+                <a href="estoque.html" class="menu-item">📖 Livros</a>
+                <a href="autores.html" class="menu-item">👤 Autores</a>
+                <a href="pedidos.html" class="menu-item">📦 Pedidos</a>
+                <a href="vendas.html" class="menu-item">📊 Relatórios</a>
+                <a href="configura.html" class="menu-item">⚙️ Configurações</a>
+            </nav>
+        </aside>
+
+    <div class="container">
+        <h1>📦 Gestão de Pedidos</h1>
+
+        <!-- Formulário para adicionar ou editar pedidos -->
+        <div class="form-container">
+            <h2 id="formTitle">Adicionar Pedido</h2>
+            <input type="hidden" id="editIndex">  <!-- Campo oculto para edição -->
+            <input type="text" id="cliente" placeholder="Nome do Cliente">
+            <input type="text" id="livro" placeholder="Livro">
+            <input type="number" id="quantidade" placeholder="Quantidade">
+            <input type="number" id="precoUnitario" placeholder="Preço do produto ou serviço">
+            <select id="tipo">
+                <option value="Compra">Compra</option>
+                <option value="Impressão ">Impressão</option>
+                <option value="Revisão">Revisão</option>
+            </select>
+            <select id="status">
+                <option value="Pendente">Pendente</option>
+                <option value="Em produção">Em Produção</option>
+                <option value="Concluído">Concluído</option>
+            </select>
+            <button id="salvarBtn" onclick="salvarPedido()">Adicionar Pedido</button>
+        </div>
+
+        <!-- Botões para emissão de faturas e relatórios -->
+        <div class="buttons">
+            <button onclick="gerarRelatorioPedidos()" class="btnrelatorio">📊 Gerar Relatório</button>
+        </div>
+
+        <!-- Tabela de Pedidos -->
+        <h2>📋 Pedidos Registrados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Livro</th>
+                    <th>Quantidade</th>
+                    <th>Tipo</th>
+                    <th>Preço unitário (KZ)</th>
+                    <th>Total (KZ)</th>
+                    <th>Status</th>
+                    <th>ID-Pedido</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaPedidos">
+                <!-- Os pedidos cadastrados aparecerão aqui -->
+            </tbody>
+        </table>
+    </div>
+    </div>
+    
+    <footer class="rodape">
+        <p>📚 Sistema de Gestão de Editora - Todos os direitos reservados &copy; 2025</p>
+      </footer>
+      
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+    <script src="pedidos.js"></script>
+</body>
+</html>

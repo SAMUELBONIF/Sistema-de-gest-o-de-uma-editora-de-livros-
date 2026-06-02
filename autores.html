@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Autores</title>
+    <link rel="stylesheet" href="autores.css">
+</head>
+<body>
+    <div class="wrapper">
+    
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+            <h2>📚 Editora</h2>
+            <nav>
+                <a href="gestão.html" class="menu-item active">🏠 Dashboard</a>
+                <a href="estoque.html" class="menu-item">📖 Livros</a>
+                <a href="autores.html" class="menu-item">👤 Autores</a>
+                <a href="pedidos.html" class="menu-item">📦 Pedidos</a>
+                <a href="vendas.html" class="menu-item">📊 Relatórios</a>
+                <a href="configura.html" class="menu-item">⚙️ Configurações</a>
+            </nav>
+        </aside>
+
+    
+
+    <div class="container">
+        <h1>👤 Gestão de Autores</h1>
+
+        <!-- Formulário para adicionar ou editar autores -->
+        <div class="form-container">
+            <h2 id="formTitle">Adicionar Autor</h2>
+            <input type="hidden" id="editIndex">  <!-- Campo oculto para edição -->
+            <input type="text" id="nome" placeholder="Nome do Autor">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="telefone" placeholder="Telefone">
+            <input type="text" id="endereco" placeholder="Endereço">
+            <button id="salvarBtn" onclick="salvarAutor()">Adicionar Autor</button>
+        </div>
+
+       
+        <input type="text" id="pesquisa" placeholder="🔍 Pesquisar Autor" onkeyup="pesquisarAutor()">
+
+          <!-- Botão para gerar relatório -->
+        <button onclick="gerarRelatorioAutores()" class="btnrelatorio">📄 Gerar Relatório</button>
+
+
+        <!-- Tabela de Autores -->
+        <h2>📋 Autores Cadastrados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Telefone</th>
+                    <th>Endereço</th>
+                    <th>ID-Autor</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaAutores">
+                <!-- Os autores cadastrados aparecerão aqui -->
+            </tbody>
+        </table>
+    </div>
+    </div>
+    <footer class="rodape">
+        <p>📚 Sistema de Gestão de Editora - Todos os direitos reservados &copy; 2025</p>
+      </footer>
+      
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>      
+    <script src="autores.js"></script>
+</body>
+</html>

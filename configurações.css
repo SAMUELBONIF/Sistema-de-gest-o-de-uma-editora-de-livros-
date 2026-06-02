@@ -1,0 +1,108 @@
+
+/* Seções de Configuração */
+.config-section {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.config-section h3 {
+    color: #1d92dc;
+}
+
+/* Inputs e Botões */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #1d92dc;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin: 10px;
+}
+
+button:hover {
+    background: #146ba1;
+}
+
+
+
+
+
+
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
+/* Ajuste do layout geral */
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Envolve todo o conteúdo */
+  .wrapper {
+    display: flex;
+    flex: 1;
+  }
+  
+  /* MENU LATERAL */
+  .menu-lateral {
+    width: 250px; /* Define a largura do menu */
+    background-color:#1d92dc ;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    overflow-y: auto; /* Adiciona scroll caso necessário */
+  }
+  
+  /* Links do menu */
+  .menu-item {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+  }
+  
+  .menu-item:hover {
+    background-color: #e7ebee;
+  }
+  
+  /* CONTEÚDO PRINCIPAL */
+  .container {
+    flex: 1;
+    margin-left: 250px; /* Empurra o conteúdo para não ficar atrás do menu */
+    padding: 20px;
+  }
+  
+  /* Rodapé */
+  .rodape {
+    background-color: #1d92dc;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    position: relative;
+  }
+  

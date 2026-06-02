@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão da Editora</title>
+    <link rel="stylesheet" href="gestão.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    
+    <!-- MENU LATERAL -->
+    <aside class="menu-lateral">
+        <h2>📚 Editora</h2>
+        <nav>
+            <a href="gestão.html" class="menu-item active">🏠 Dashboard</a>
+            <a href="estoque.html" class="menu-item">📖 Livros</a>
+            <a href="autores.html" class="menu-item">👤 Autores</a>
+            <a href="pedidos.html" class="menu-item">📦 Pedidos</a>
+            <a href="vendas.html" class="menu-item">📊 Relatórios</a>
+            <a href="configura.html" class="menu-item">⚙️ Configurações</a>
+        
+          
+        </nav>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="content">
+        <section id="dashboard" class="tab-content active">
+            <h1>🏠 Dashboard</h1>
+       <h1 class="bv">BEM-VINDO , SAMUEL BONIFÁCIO</h1>
+            <!-- Cards Resumo -->
+            <div class="cards">
+                <div class="card" id="livros" >
+                    <h3>120</h3>
+                    <p>📚 Livros Cadastrados</p>
+                </div>
+                <div class="card" id="pedidos">
+                    <h3>35</h3>
+                    <p>📦 Pedidos Pendentes</p>
+                </div>
+                <div class="card" id="faturamento">
+                    <h3 >KZ 15.000</h3>
+                    <p>💰 Faturamento Mensal</p>
+                </div>
+                <div class="card" id="Autores" >
+                    <h3>8</h3>
+                    <p>👤 Novos Autores</p>
+                </div>
+            </div>
+
+            <!-- Gráfico de Vendas -->
+            <div class="chart">
+                <h2>📈 Desempenho de Vendas</h2>
+                <canvas id="graficoLinha"></canvas>
+            </div>
+            
+        </section>
+
+        <!-- Tabela Últimos Pedidos -->
+        <div class="table">
+            <h2>Últimos Pedidos</h2>
+            <table>
+                <thead>
+                    <tr>
+                    <th>Cliente</th>
+                    <th>Livro</th>
+                    <th>Quantidade</th>
+                    <th>Tipo</th>
+                    <th>Preço unitário</th>
+                    <th>Total (KZ)</th>
+                    <th>Id-Pedido</th>
+                    <th>Status</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Amós Domingos</td>
+                        <td>Programação web</td>
+                        <td>10</td>
+                        <td>compra</td>
+                        <td>10.000</td>
+                        <td>100.000</td>
+                        <td>145726</td>
+                        <td>Concluido</td>
+                    </tr>
+                    <tr>
+                        <td>Elias Agostinho</td>
+                        <td>Contos da minha Alma</td>
+                        <td>3</td>
+                        <td>Impressão</td>
+                        <td>5.000</td>
+                        <td>15.000</td>
+                        <TD>415782</TD>
+                        <td>Pendente</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    
+  </div> <!-- Fim da Wrapper -->
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+      <p>📚 Sistema de Gestão de Editora - Todos os direitos reservados &copy; 2025</p>
+  </footer>
+
+  <!-- Biblioteca Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="gestão.js"></script>
+
+</body>
+</html>

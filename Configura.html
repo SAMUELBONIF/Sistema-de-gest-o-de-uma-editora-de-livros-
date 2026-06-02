@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - Gestão da Editora</title>
+    <link rel="stylesheet" href="configurações.css">
+</head>
+<body>
+
+    <div class="wrapper">
+    
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+            <h2>📚 Editora</h2>
+            <nav>
+                <a href="gestão.html" class="menu-item active">🏠  Dashboard</a>
+                <a href="estoque.html" class="menu-item">📖 Livros</a>
+                <a href="autores.html" class="menu-item">👤 Autores</a>
+                <a href="pedidos.html" class="menu-item">📦 Pedidos</a>
+                <a href="vendas.html" class="menu-item">📊 Relatórios</a>
+                <a href="configura.html" class="menu-item">⚙️ Configurações</a>
+            </nav>
+        </aside>
+
+    <!-- Container Principal -->
+    <div class="container">
+
+       <!-- Exibir Usuário Logado -->
+<div class="config-section">
+    <h3>🔑 Sessão Atual</h3>
+    <p><strong>Usuário Logado:</strong> <span id="usuarioAtual"></span></p>
+    <button onclick="fazerLogout()">🚪 Terminar Sessão</button>
+</div>
+
+        <h2>🔧 Configurações Gerais</h2>
+
+        <!-- Seção Editora -->
+        <div class="config-section">
+            <h3>🏢 Informações da Editora</h3>
+            <label>Nome:</label>
+            <input type="text" id="editoraNome" placeholder="Digite o nome da editora">
+            <label>Endereço:</label>
+            <input type="text" id="editoraEndereco" placeholder="Digite o endereço">
+            <label>Contato:</label>
+            <input type="text" id="editoraContato" placeholder="Digite o telefone/email">
+            <label>Logo:</label>
+            <input type="file" id="editoraLogo">
+            <button onclick="salvarConfiguracoes()">Salvar Alterações</button>
+        </div>
+
+        <!-- Seção Métodos de Pagamento -->
+        <div class="config-section">
+            <h3>💳 Métodos de Pagamento</h3>
+            <label>Escolha um método:</label>
+            <select id="metodoPagamento">
+                <option value="transferência">Transferência bancária</option>
+                <option value="pix">Express</option>
+                <option value="cartao">Cartão de Débito</option>
+                
+            </select>
+            <button onclick="salvarPagamento()">Salvar</button>
+        </div>
+
+        <!-- Seção Usuários e Permissões -->
+        <div class="config-section">
+            <h3>🔑 Gerenciamento de Usuários</h3>
+            <input type="text" id="usuarioNome" placeholder="Nome do usuário">
+            <input type="password" id="usuarioPasse" placeholder="Passe do usuário">
+            <select id="usuarioPermissao">
+                <option value="admin">Administrador</option>
+                <option value="editor">Editor</option>
+                <option value="visualizador">Visualizador</option>
+            </select>
+            <button onclick="adicionarUsuario()">Adicionar Usuário</button>
+            <h4>Usuários Cadastrados:</h4>
+           <ul id="listaUsuarios"></ul>
+
+        </div>
+
+        <!-- Seção Exportar e Importar Dados -->
+        <div class="config-section">
+            <h3>📂 Backup de Dados</h3>
+            <button onclick="exportarDados()">📤 Exportar Dados</button>
+            <button onclick="document.getElementById('importFile').click()">📥 Importar Dados</button>
+            <input type="file" id="importFile" style="display: none;">
+        </div>
+    </div>
+
+</div>
+
+    <footer class="rodape">
+        <p>📚 Sistema de Gestão de Editora - Todos os direitos reservados &copy; 2025</p>
+    </footer>
+      
+    <script src="configurações.js"></script>
+</body>
+</html>

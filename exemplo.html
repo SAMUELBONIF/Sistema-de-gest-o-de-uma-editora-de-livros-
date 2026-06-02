@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software de Gestão para Editoras</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>📚 Software de Gestão para Editoras</h1>
+        <p>Simplifique a administração da sua editora com uma solução completa e intuitiva.</p>
+        <a href="#planos" class="btn">Conheça os Planos</a>
+    </header>
+
+    <style>body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f8f8f8;
+        text-align: center;
+    }
+    
+    header {
+        background: #1d92dc;
+        color: white;
+        padding: 40px 20px;
+    }
+    
+    .btn {
+        display: inline-block;
+        padding: 12px 20px;
+        background: #fff;
+        color: #1d92dc;
+        border-radius: 5px;
+        text-decoration: none;
+        margin-top: 15px;
+        font-weight: bold;
+    }
+    
+    .features {
+        padding: 40px 20px;
+        background: #fff;
+    }
+    
+    .feature {
+        margin: 20px 0;
+    }
+    
+    #planos {
+        padding: 40px 20px;
+        background: #f0f0f0;
+    }
+    
+    .planos-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .plano {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 250px;
+        text-align: center;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .plano h3 {
+        color: #1d92dc;
+    }
+    
+    .destaque {
+        border: 2px solid #1d92dc;
+    }
+    
+    button {
+        background: #1d92dc;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+    
+    button:hover {
+        background: #0f6fb2;
+    }
+    
+    .depoimentos {
+        padding: 30px;
+        background: #e0e0e0;
+    }
+    
+    footer {
+        background: #1d92dc;
+        color: white;
+        padding: 15px;
+        margin-top: 20px;
+    }
+    </style>
+
+    <section class="features">
+        <h2>🚀 Funcionalidades do Software</h2>
+        <div class="feature">
+            <h3>📦 Gestão de Estoque</h3>
+            <p>Controle total sobre livros, tiragens e disponibilidade de exemplares.</p>
+        </div>
+        <div class="feature">
+            <h3>💰 Financeiro Integrado</h3>
+            <p>Emissão de notas, relatórios de vendas e controle de royalties para autores.</p>
+        </div>
+        <div class="feature">
+            <h3>📖 Catálogo Digital</h3>
+            <p>Gerencie títulos, ISBN, categorias e facilite a venda online.</p>
+        </div>
+        <div class="feature">
+            <h3>👥 Gestão de Autores</h3>
+            <p>Organize contratos, pagamentos e histórico de publicações.</p>
+        </div>
+    </section>
+
+    <section id="planos">
+        <h2>💲 Planos e Preços</h2>
+        <div class="planos-container">
+            <div class="plano">
+                <h3>📌 Básico</h3>
+                <p>Ideal para pequenas editoras</p>
+                <p><strong>R$ 99/mês</strong></p>
+                <button onclick="comprar('Básico')">Comprar Agora</button>
+            </div>
+            <div class="plano destaque">
+                <h3>🔥 Profissional</h3>
+                <p>Perfeito para editoras de médio porte</p>
+                <p><strong>R$ 199/mês</strong></p>
+                <button onclick="comprar('Profissional')">Comprar Agora</button>
+            </div>
+            <div class="plano">
+                <h3>🏢 Empresarial</h3>
+                <p>Para grandes editoras</p>
+                <p><strong>R$ 399/mês</strong></p>
+                <button onclick="comprar('Empresarial')">Comprar Agora</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="depoimentos">
+        <h2>💬 O que nossos clientes dizem</h2>
+        <p>“Esse software revolucionou a maneira como gerimos nossos livros e contratos! Recomendo.” – Editora Alfa</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 - Software para Editoras. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

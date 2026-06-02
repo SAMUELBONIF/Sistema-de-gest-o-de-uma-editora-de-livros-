@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Editora</h1>
+
+        <!-- Seção de login -->
+        <div id="loginSection">
+            <h2>🔐 Login</h2>
+            
+            <input type="text" id="username" placeholder="Usuário">
+            <input type="password" id="password" placeholder="Senha">
+            <button id="loginButton" onclick="fazerLogin()">Entrar</button>
+            <p>Esqueceu a senha ? </p>
+
+            <p id="loginError" class="error"></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
